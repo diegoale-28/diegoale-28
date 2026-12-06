@@ -1,7 +1,6 @@
 # Diego Avila
 
-**Estudiante de Ingeniería en Sistemas.** Programo en C: interfaces, manejo de archivos y lógica de negocio. Me interesa el software que funciona sin depender de diez librerías.
-
+**Estudiante de Ingeniería en Sistemas.** 
 ---
 
 ### En qué estoy
