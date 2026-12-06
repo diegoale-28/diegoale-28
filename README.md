@@ -1,45 +1,44 @@
 # Diego Avila
 
-**Desarrollador de software.** Construyo sistemas donde el backend hace el trabajo pesado: servidores en **C** y frontends sin dependencias. Parte del equipo de **DANIHWEB**.
+**Estudiante de Ingeniería en Sistemas.** Programo en C: interfaces, manejo de archivos y lógica de negocio. Me interesa el software que funciona sin depender de diez librerías.
 
 ---
 
-### Qué hago
+### En qué estoy
 
-- **Backend en C**: servidores HTTP, sesiones, autenticación, persistencia y auditoría sin frameworks ni base de datos externa.
-- **Frontend vanilla**: HTML, CSS y JavaScript puro, interfaces rápidas que no cargan 300 KB de librerías para mostrar una tabla.
-- **Producto completo**: del PRD al código, con roles, permisos y pruebas.
+- **Sistemas académicos**: gestión de estudiantes, docentes, secciones, planes de evaluación, notas y actas.
+- **Interfaces desde cero**: dibujar pantallas, menús y formularios sobre la consola, sin frameworks ni librerías de UI.
+- **C y arquitectura**: módulos con responsabilidades claras, persistencia propia y compilación reproducible.
 
 ---
 
 ### Stack
 
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GCC](https://img.shields.io/badge/GCC-A42E2B?style=flat-square&logo=gnu&logoColor=white)
+![Make](https://img.shields.io/badge/Make-6D00CC?style=flat-square&logo=make&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
 
 ---
 
 ### Proyecto principal
 
-**[SiGA — Sistema Integral de Gestión Académica](https://github.com/diegoale-28/siga)**
+**[SGA — Sistema de Gestión Académica](https://github.com/diegoale-28/sga)**
 
-Sistema para centralizar las calificaciones de una institución de educación superior y eliminar el Excel y el papel.
+Aplicación de escritorio para Windows que administra secciones, docentes, planes de evaluación, notas y actas, con roles de administrador y docente.
 
 | | |
 |---|---|
-| **Backend** | Servidor HTTP escrito en C puro, sin dependencias |
-| **Persistencia** | Archivos binarios `.dat`, sin base de datos externa |
-| **Seguridad** | Roles admin/docente, contraseñas con SHA-256, sesiones de 8 h |
-| **Trazabilidad** | Auditoría de cada cambio de nota, con motivo obligatorio |
-| **Salidas** | Actas en CSV y PDF, respaldo automático de datos |
+| **Lenguaje** | C, sin frameworks y sin base de datos |
+| **Interfaz** | Motor propio sobre la API de consola: ventanas, marcos, menús con teclado, campos validados, pantalla de carga y pantalla completa con F11 |
+| **Datos** | Archivo de texto versionado con cabecera propia, validado al abrir |
+| **Lógica** | Nota definitiva calculada por ponderaciones, escala 0-20, actas exportables |
+| **Estado** | Compila sin advertencias; build automático en Windows con GitHub Actions |
 
 ---
 
 ### Contacto
 
-GitHub es el mejor canal: abre un issue en cualquiera de los repos.
+GitHub es el canal: abre un issue en el repo del proyecto.
