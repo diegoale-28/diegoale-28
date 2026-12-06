@@ -1,6 +1,6 @@
 # Diego Avila
 
-**Estudiante de Ingeniería en Sistemas e Informática.**
+**Estudiante de segundo año de Ingeniería en Sistemas e Informática.**
 
 ---
 
