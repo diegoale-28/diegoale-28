@@ -1,6 +1,7 @@
 # Diego Avila
 
-**Estudiante de Ingeniería en Sistemas.** 
+**Estudiante de Ingeniería en Sistemas e Informática.** Programo en C: interfaces, manejo de archivos y lógica de negocio. Me interesa el software que funciona sin depender de diez librerías.
+
 ---
 
 ### En qué estoy
@@ -28,6 +29,8 @@
 
 Aplicación de escritorio para Windows que administra secciones, docentes, planes de evaluación, notas y actas, con roles de administrador y docente.
 
+Proyecto final del primer año de la carrera.
+
 | | |
 |---|---|
 | **Lenguaje** | C, sin frameworks y sin base de datos |
@@ -40,4 +43,7 @@ Aplicación de escritorio para Windows que administra secciones, docentes, plane
 
 ### Contacto
 
-GitHub es el canal: abre un issue en el repo del proyecto.
+**aviladiego2810@gmail.com**
+
+[![Email](https://img.shields.io/badge/aviladiego2810@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:aviladiego2810@gmail.com)
+
